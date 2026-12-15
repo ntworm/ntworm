@@ -32,8 +32,8 @@
       <p>
         <img src="https://img.shields.io/github/stars/ntworm/rc-surface?style=flat-square&color=F2B94B" alt="stars" />
         <img src="https://img.shields.io/github/last-commit/ntworm/rc-surface?style=flat-square" alt="last-commit" /><br />
-        <img src="https://img.shields.io/github/v/release/ntworm/rc-surface?style=flat-square&color=2EC4B6&label=release" alt="v/release" />
         <img src="https://img.shields.io/badge/license-PolyForm_NC-2EC4B6?style=flat-square" alt="license PolyForm_NC" />
+        <img src="https://img.shields.io/badge/platform-Ableton_Live_12-2EC4B6?style=flat-square" alt="platform Ableton_Live_12" />
       </p>
     </td>
     <td width="50%" valign="top" align="center">
@@ -43,8 +43,8 @@
       <p>
         <img src="https://img.shields.io/github/stars/ntworm/rc-setlist?style=flat-square&color=F2B94B" alt="stars" />
         <img src="https://img.shields.io/github/last-commit/ntworm/rc-setlist?style=flat-square" alt="last-commit" /><br />
+        <img src="https://img.shields.io/badge/license-Commercial-2EC4B6?style=flat-square" alt="license Commercial" />
         <img src="https://img.shields.io/badge/platform-Windows_%7C_macOS-2EC4B6?style=flat-square" alt="platform Windows_%7C_macOS" />
-        <img src="https://img.shields.io/badge/trial-10_days-F2B94B?style=flat-square" alt="trial 10_days" />
       </p>
     </td>
   </tr>
@@ -56,8 +56,8 @@
       <p>
         <img src="https://img.shields.io/github/stars/ntworm/phaseslip-luna?style=flat-square&color=F2B94B" alt="stars" />
         <img src="https://img.shields.io/github/last-commit/ntworm/phaseslip-luna?style=flat-square" alt="last-commit" /><br />
+        <img src="https://img.shields.io/badge/license-Commercial-2EC4B6?style=flat-square" alt="license Commercial" />
         <img src="https://img.shields.io/badge/platform-Windows_%7C_macOS-2EC4B6?style=flat-square" alt="platform Windows_%7C_macOS" />
-        <img src="https://img.shields.io/badge/trial-10_days-F2B94B?style=flat-square" alt="trial 10_days" />
       </p>
     </td>
     <td width="50%" valign="top" align="center">
@@ -65,9 +65,7 @@
       <p>A browser instrument for playing Gaussian splat captures live to music. Light, fog, glitch and camera act on the capture, and Ableton Live drives every control over MIDI.</p>
       <p><a href="https://ntworm.github.io/work/interakt"><strong>Project page</strong></a></p>
       <p>
-        <img src="https://img.shields.io/badge/status-in_development-F2B94B?style=flat-square" alt="status in_development" /><br />
-        <img src="https://img.shields.io/badge/engine-Gaussian_splats-2EC4B6?style=flat-square" alt="engine Gaussian_splats" />
-        <img src="https://img.shields.io/badge/control-MIDI-2EC4B6?style=flat-square" alt="control MIDI" />
+        <img src="https://img.shields.io/badge/status-in_development-F2B94B?style=flat-square" alt="status in_development" />
       </p>
     </td>
   </tr>
