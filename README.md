@@ -38,8 +38,8 @@
     </td>
     <td width="50%" valign="top" align="center">
       <h3 align="center">RC Setlist</h3>
-      <p>An app for Windows and macOS that runs a live show from Ableton Live. Songs and sections come from your Arrangement locators. Phones on the network show the lyrics or work as a remote.</p>
-      <p><a href="https://gabworm.gumroad.com/l/rc-setlist-trial"><strong>10-day free trial</strong></a> · <a href="https://ntworm.github.io/rc-setlist-desktop/"><strong>Page</strong></a> · <a href="https://github.com/ntworm/rc-setlist"><strong>Extension source</strong></a></p>
+      <p>An app for Windows and macOS that runs a live show from Ableton Live. Songs and sections come from your Arrangement locators. Phones on the network show the lyrics or work as a remote. The paid app is separate from the free Live extension.</p>
+      <p><a href="https://gabworm.gumroad.com/l/rc-setlist-trial"><strong>10-day free trial</strong></a> · <a href="https://ntworm.github.io/rc-setlist-desktop/"><strong>Page</strong></a> · <a href="https://github.com/ntworm/rc-setlist"><strong>Free Live extension (source)</strong></a></p>
       <p>
         <img src="https://img.shields.io/github/stars/ntworm/rc-setlist?style=flat-square&color=F2B94B" alt="stars" />
         <img src="https://img.shields.io/github/last-commit/ntworm/rc-setlist?style=flat-square" alt="last-commit" /><br />
