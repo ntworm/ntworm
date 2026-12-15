@@ -38,13 +38,11 @@
   </tr>
   <tr>
     <td width="50%" valign="top" align="center">
-      <a href="https://ntworm.github.io/rc-surface/"><img src="./assets/rc-surface.svg" width="64" alt="RC Surface" /></a>
       <h3>RC Surface</h3>
       <p>A free extension for Ableton Live. A phone or tablet browser becomes a control surface: pads, knobs, faders, XY pads, mixer and transport. Motion sensors, microphone and camera can be mapped to Live parameters.</p>
       <p><a href="https://github.com/ntworm/rc-surface"><strong>Source</strong></a> · <a href="https://ntworm.github.io/rc-surface/"><strong>Page</strong></a> <img src="https://img.shields.io/github/stars/ntworm/rc-surface?style=flat-square&label=stars&color=F2B94B" alt="stars" /></p>
     </td>
     <td width="50%" valign="top" align="center">
-      <a href="https://ntworm.github.io/work/interakt"><img src="./assets/interakt.svg" width="64" alt="INTER:AKT" /></a>
       <h3>INTER:AKT</h3>
       <p>A browser instrument for playing Gaussian splat captures live to music. Light, fog, glitch and camera act on the capture, and Ableton Live drives every control over MIDI. In development.</p>
       <p><a href="https://ntworm.github.io/work/interakt"><strong>Project page</strong></a></p>
