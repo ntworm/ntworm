@@ -24,21 +24,21 @@
 <table>
   <tr>
     <td width="50%" valign="top" align="center">
+      <h3>RC Surface</h3>
+      <p>A free extension for Ableton Live. A phone or tablet browser becomes a control surface: pads, knobs, faders, XY pads, mixer and transport. Motion sensors, microphone and camera can be mapped to Live parameters.</p>
+      <p><a href="https://github.com/ntworm/rc-surface"><strong>Source</strong></a> · <a href="https://ntworm.github.io/rc-surface/"><strong>Page</strong></a> <img src="https://img.shields.io/github/stars/ntworm/rc-surface?style=flat-square&label=stars&color=F2B94B" alt="stars" /></p>
+    </td>
+    <td width="50%" valign="top" align="center">
       <h3>RC Setlist</h3>
       <p>An app for Windows and macOS that runs a live show from Ableton Live. Songs and sections come from the locators in your Arrangement: click a song and Live jumps to it. Phones on the same network show the lyrics or work as a remote.</p>
       <p><a href="https://gabworm.gumroad.com/l/rc-setlist-trial"><strong>10-day free trial</strong></a> · <a href="https://ntworm.github.io/rc-setlist-desktop/"><strong>Page</strong></a> · <a href="https://github.com/ntworm/rc-setlist"><strong>Live extension source</strong></a> <img src="https://img.shields.io/github/stars/ntworm/rc-setlist?style=flat-square&label=stars&color=F2B94B" alt="stars" /></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top" align="center">
       <h3>PhaseSlip</h3>
       <p>Aligns the phase of clips that recorded the same source, like a boom and lavaliers or close mics and a room mic. It cuts each clip where the delay changes and shifts every piece by whole samples. Runs in LUNA, in Ableton Live and as a standalone app for Windows and macOS that reads AAF.</p>
       <p>10-day free trial: <a href="https://gabworm.gumroad.com/l/phaseslip-luna-trial"><strong>LUNA</strong></a> · <a href="https://gabworm.gumroad.com/l/phaseslip-live-trial"><strong>Live</strong></a> · <a href="https://gabworm.gumroad.com/l/phaseslip-standalone-trial"><strong>Standalone</strong></a> · <a href="https://ntworm.github.io/phaseslip-desktop/"><strong>Page</strong></a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top" align="center">
-      <h3>RC Surface</h3>
-      <p>A free extension for Ableton Live. A phone or tablet browser becomes a control surface: pads, knobs, faders, XY pads, mixer and transport. Motion sensors, microphone and camera can be mapped to Live parameters.</p>
-      <p><a href="https://github.com/ntworm/rc-surface"><strong>Source</strong></a> · <a href="https://ntworm.github.io/rc-surface/"><strong>Page</strong></a> <img src="https://img.shields.io/github/stars/ntworm/rc-surface?style=flat-square&label=stars&color=F2B94B" alt="stars" /></p>
     </td>
     <td width="50%" valign="top" align="center">
       <h3>INTER:AKT</h3>
