@@ -31,7 +31,7 @@
       <p><a href="https://github.com/ntworm/rc-surface"><strong>Source</strong></a> · <a href="https://ntworm.github.io/rc-surface/"><strong>Page</strong></a></p>
       <p>
         <img src="https://img.shields.io/github/stars/ntworm/rc-surface?style=flat-square&color=F2B94B" alt="stars" />
-        <img src="https://img.shields.io/github/v/release/ntworm/rc-surface?style=flat-square&color=2EC4B6&label=release" alt="v/release" />
+        <img src="https://img.shields.io/github/v/release/ntworm/rc-surface?style=flat-square&color=2EC4B6&label=release" alt="v/release" /><br />
         <img src="https://img.shields.io/badge/license-PolyForm_NC-2EC4B6?style=flat-square" alt="license PolyForm_NC" />
       </p>
     </td>
@@ -41,7 +41,7 @@
       <p><a href="https://gabworm.gumroad.com/l/rc-setlist-trial"><strong>10-day free trial</strong></a> · <a href="https://ntworm.github.io/rc-setlist-desktop/"><strong>Page</strong></a> · <a href="https://github.com/ntworm/rc-setlist"><strong>Extension source</strong></a></p>
       <p>
         <img src="https://img.shields.io/github/stars/ntworm/rc-setlist?style=flat-square&color=F2B94B" alt="stars" />
-        <img src="https://img.shields.io/badge/platform-Windows_%7C_macOS-2EC4B6?style=flat-square" alt="platform Windows_%7C_macOS" />
+        <img src="https://img.shields.io/badge/platform-Windows_%7C_macOS-2EC4B6?style=flat-square" alt="platform Windows_%7C_macOS" /><br />
         <img src="https://img.shields.io/badge/trial-10_days-F2B94B?style=flat-square" alt="trial 10_days" />
       </p>
     </td>
@@ -53,7 +53,7 @@
       <p>Trial: <a href="https://gabworm.gumroad.com/l/phaseslip-luna-trial"><strong>LUNA</strong></a> · <a href="https://gabworm.gumroad.com/l/phaseslip-live-trial"><strong>Live</strong></a> · <a href="https://gabworm.gumroad.com/l/phaseslip-standalone-trial"><strong>App</strong></a> · <a href="https://ntworm.github.io/phaseslip-desktop/"><strong>Page</strong></a></p>
       <p>
         <img src="https://img.shields.io/badge/editions-LUNA_%7C_Live_%7C_App-2EC4B6?style=flat-square" alt="editions LUNA_%7C_Live_%7C_App" />
-        <img src="https://img.shields.io/badge/platform-Win_%7C_macOS-2EC4B6?style=flat-square" alt="platform Win_%7C_macOS" />
+        <img src="https://img.shields.io/badge/platform-Win_%7C_macOS-2EC4B6?style=flat-square" alt="platform Win_%7C_macOS" /><br />
         <img src="https://img.shields.io/badge/trial-10_days-F2B94B?style=flat-square" alt="trial 10_days" />
       </p>
     </td>
@@ -63,7 +63,7 @@
       <p><a href="https://ntworm.github.io/work/interakt"><strong>Project page</strong></a></p>
       <p>
         <img src="https://img.shields.io/badge/status-in_development-F2B94B?style=flat-square" alt="status in_development" />
-        <img src="https://img.shields.io/badge/engine-Gaussian_splats-2EC4B6?style=flat-square" alt="engine Gaussian_splats" />
+        <img src="https://img.shields.io/badge/engine-Gaussian_splats-2EC4B6?style=flat-square" alt="engine Gaussian_splats" /><br />
         <img src="https://img.shields.io/badge/control-MIDI-2EC4B6?style=flat-square" alt="control MIDI" />
       </p>
     </td>
