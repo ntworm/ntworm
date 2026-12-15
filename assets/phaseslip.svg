@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="PhaseSlip">
+  <title>PhaseSlip</title>
+  <rect width="100" height="100" fill="#222222"/>
+  <g transform="rotate(30 50 50)">
+    <path d="M50 10A20 20 0 0 0 50 50A20 20 0 0 1 50 90" fill="none" stroke="#eeeeee" stroke-width="8"/>
+    <rect x="46.5" y="32" width="7" height="36" fill="#ffa133"/>
+  </g>
+</svg>
