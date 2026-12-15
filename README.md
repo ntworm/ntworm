@@ -21,75 +21,38 @@
 
 </div>
 
-## Products
-
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">RC Setlist</h3>
-      <p>A Windows app that runs a live show from Ableton Live. Songs and sections are read from the locators in your Arrangement: click a song and Live jumps to it. Phones on the same network show the lyrics or work as a remote.</p>
-      <p align="center">
-        <a href="https://ntworm.github.io/rc-setlist-desktop/"><strong>Page</strong></a> ·
-        <a href="https://gabworm.gumroad.com/l/rc-setlist-trial"><strong>10-day free trial</strong></a>
-      </p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Windows-app-F2B94B?style=flat-square" alt="" />
-        <img src="https://img.shields.io/badge/Ableton_Live-12-2EC4B6?style=flat-square" alt="" />
-      </p>
+    <td width="50%" valign="top" align="center">
+      <a href="https://ntworm.github.io/rc-setlist-desktop/"><img src="https://ntworm.github.io/rc-setlist-desktop/assets/og-image.png" width="100%" alt="RC Setlist" /></a>
+      <h3>RC Setlist</h3>
+      <p>A Windows app that runs a live show from Ableton Live. Songs and sections come from the locators in your Arrangement: click a song and Live jumps to it. Phones on the same network show the lyrics or work as a remote.</p>
+      <p><a href="https://gabworm.gumroad.com/l/rc-setlist-trial"><strong>10-day free trial</strong></a> · <a href="https://ntworm.github.io/rc-setlist-desktop/"><strong>Page</strong></a> · <a href="https://github.com/ntworm/rc-setlist"><strong>Live extension source</strong></a> <img src="https://img.shields.io/github/stars/ntworm/rc-setlist?style=flat-square&label=stars&color=F2B94B" alt="stars" /></p>
     </td>
-    <td width="50%" valign="top">
-      <h3 align="center">PhaseSlip</h3>
-      <p>Aligns the phase of clips that recorded the same source, like a boom and lavaliers or close mics and a room mic. It cuts each clip where the delay changes and shifts every piece by whole samples. You hear the result before anything is written.</p>
-      <p align="center">
-        <a href="https://ntworm.github.io/phaseslip-desktop/"><strong>Page</strong></a> ·
-        Trial: <a href="https://gabworm.gumroad.com/l/phaseslip-luna-trial"><strong>LUNA</strong></a> ·
-        <a href="https://gabworm.gumroad.com/l/phaseslip-live-trial"><strong>Live</strong></a> ·
-        <a href="https://gabworm.gumroad.com/l/phaseslip-standalone-trial"><strong>Windows</strong></a>
-      </p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/LUNA-Add_On-F2B94B?style=flat-square" alt="" />
-        <img src="https://img.shields.io/badge/Ableton_Live-extension-2EC4B6?style=flat-square" alt="" />
-        <img src="https://img.shields.io/badge/Windows-AAF-F2B94B?style=flat-square" alt="" />
-      </p>
+    <td width="50%" valign="top" align="center">
+      <a href="https://ntworm.github.io/phaseslip-desktop/"><img src="https://ntworm.github.io/phaseslip-desktop/brand/og-image.png" width="100%" alt="PhaseSlip" /></a>
+      <h3>PhaseSlip</h3>
+      <p>Aligns the phase of clips that recorded the same source, like a boom and lavaliers or close mics and a room mic. It cuts each clip where the delay changes and shifts every piece by whole samples. Runs in LUNA, in Ableton Live and as a Windows app that reads AAF.</p>
+      <p>10-day free trial: <a href="https://gabworm.gumroad.com/l/phaseslip-luna-trial"><strong>LUNA</strong></a> · <a href="https://gabworm.gumroad.com/l/phaseslip-live-trial"><strong>Live</strong></a> · <a href="https://gabworm.gumroad.com/l/phaseslip-standalone-trial"><strong>Windows</strong></a> · <a href="https://ntworm.github.io/phaseslip-desktop/"><strong>Page</strong></a></p>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">RC Surface</h3>
-      <p>A free Ableton Live extension. A phone or tablet browser becomes a control surface: pads, knobs, faders, XY pads, mixer and transport. Motion sensors, microphone and camera can be mapped to Live parameters. Nothing is installed on the phone.</p>
-      <p align="center">
-        <a href="https://github.com/ntworm/rc-surface"><strong>Source</strong></a> ·
-        <a href="https://ntworm.github.io/rc-surface/"><strong>Page</strong></a>
-      </p>
-      <p align="center">
-        <img src="https://img.shields.io/github/stars/ntworm/rc-surface?style=flat-square&color=F2B94B" alt="stars" />
-        <img src="https://img.shields.io/badge/price-free-2EC4B6?style=flat-square" alt="" />
-      </p>
+    <td width="50%" valign="top" align="center">
+      <a href="https://ntworm.github.io/rc-surface/"><img src="https://ntworm.github.io/rc-surface/og-image.png" width="100%" alt="RC Surface" /></a>
+      <h3>RC Surface</h3>
+      <p>A free Ableton Live extension. A phone or tablet browser becomes a control surface: pads, knobs, faders, XY pads, mixer and transport. Motion sensors, microphone and camera can be mapped to Live parameters.</p>
+      <p><a href="https://github.com/ntworm/rc-surface"><strong>Source</strong></a> · <a href="https://ntworm.github.io/rc-surface/"><strong>Page</strong></a> <img src="https://img.shields.io/github/stars/ntworm/rc-surface?style=flat-square&label=stars&color=F2B94B" alt="stars" /></p>
     </td>
-    <td width="50%" valign="top">
-      <h3 align="center">Ableton MCP Server</h3>
-      <p>A Model Context Protocol server for Ableton Live. It gives AI agents and scripts 97 tools to read a Live Set, edit MIDI, control devices and analyze audio.</p>
-      <p align="center">
-        <a href="https://github.com/ntworm/ableton-mcp-server"><strong>Source</strong></a> ·
-        <a href="https://ntworm.github.io/ableton-mcp-server/"><strong>Page</strong></a>
-      </p>
-      <p align="center">
-        <img src="https://img.shields.io/github/stars/ntworm/ableton-mcp-server?style=flat-square&color=F2B94B" alt="stars" />
-        <img src="https://img.shields.io/badge/license-MIT-2EC4B6?style=flat-square" alt="" />
-      </p>
+    <td width="50%" valign="top" align="center">
+      <a href="https://ntworm.github.io/work/interakt"><img src="./assets/interakt.jpg" width="100%" alt="INTER:AKT" /></a>
+      <h3>INTER:AKT</h3>
+      <p>A browser instrument for playing Gaussian splat captures live to music. Light, fog, glitch and camera act on the capture, and Ableton Live drives every control over MIDI. In development.</p>
+      <p><a href="https://ntworm.github.io/work/interakt"><strong>Project page</strong></a></p>
     </td>
   </tr>
 </table>
 
 <p align="center">
-  Film sound, music and audiovisual work, with credits: <a href="https://ntworm.github.io/"><strong>ntworm.github.io</strong></a>
+  Film sound, music and audiovisual work, with credits: <a href="https://ntworm.github.io/"><strong>ntworm.github.io</strong></a><br />
+  <sub>Also: <a href="https://www.fxhash.xyz/u/nt_worm">fxhash</a> · <a href="mailto:gabrielwormm@gmail.com">email</a></sub>
 </p>
-
-## Work
-
-- **Film sound:** sound direction, editing, design, dialogue, mixing and location sound.
-- **Music:** composition, recording, production, mixing and mastering.
-- **Tools:** Max/MSP, Max4Live, Web Audio, MIDI, OSC and sensors, built for performance.
-- **Generative audiovisual:** Hydra.js, Max and Ableton Live. See [fxhash](https://www.fxhash.xyz/u/nt_worm).
-
-Contact: [email](mailto:gabrielwormm@gmail.com), [LinkedIn](https://linkedin.com/in/gabrielworm) or Discord `@gabworm`.
