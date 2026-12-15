@@ -52,7 +52,7 @@
     <td width="50%" valign="top" align="center">
       <h3 align="center">PhaseSlip</h3>
       <p>Aligns the phase of mics that recorded the same source, like a boom and lavaliers. It cuts each clip where the delay changes and shifts every piece by whole samples. You hear it before it is written.</p>
-      <p>Trial: <a href="https://gabworm.gumroad.com/l/phaseslip-luna-trial"><strong>LUNA</strong></a> · <a href="https://gabworm.gumroad.com/l/phaseslip-live-trial"><strong>Live</strong></a> · <a href="https://gabworm.gumroad.com/l/phaseslip-standalone-trial"><strong>App</strong></a> · <a href="https://ntworm.github.io/phaseslip-desktop/"><strong>Page</strong></a></p>
+      <p><a href="https://ntworm.github.io/phaseslip-desktop/"><strong>Page</strong></a> · <a href="https://github.com/ntworm/phaseslip-luna"><strong>LUNA source</strong></a><br />10-day free trial: <a href="https://gabworm.gumroad.com/l/phaseslip-luna-trial"><strong>LUNA</strong></a> · <a href="https://gabworm.gumroad.com/l/phaseslip-live-trial"><strong>Live</strong></a> · <a href="https://gabworm.gumroad.com/l/phaseslip-standalone-trial"><strong>App</strong></a></p>
       <p>
         <img src="https://img.shields.io/github/stars/ntworm/phaseslip-luna?style=flat-square&color=F2B94B" alt="stars" />
         <img src="https://img.shields.io/github/last-commit/ntworm/phaseslip-luna?style=flat-square" alt="last-commit" /><br />
