@@ -39,7 +39,7 @@
     <td width="50%" valign="top" align="center">
       <h3 align="center">RC Setlist</h3>
       <p>An app for Windows and macOS that runs a live show from Ableton Live. Songs and sections come from your Arrangement locators. Phones on the network show the lyrics or work as a remote. The paid app is separate from the free Live extension.</p>
-      <p><a href="https://gabworm.gumroad.com/l/rc-setlist-trial"><strong>10-day free trial</strong></a> · <a href="https://ntworm.github.io/rc-setlist-desktop/"><strong>Page</strong></a> · <a href="https://github.com/ntworm/rc-setlist"><strong>Free Live extension (source)</strong></a></p>
+      <p><a href="https://github.com/ntworm/rc-setlist"><strong>Source</strong></a> (free Live extension) · <a href="https://ntworm.github.io/rc-setlist-desktop/"><strong>Page</strong></a> · <a href="https://gabworm.gumroad.com/l/rc-setlist-trial"><strong>10-day free trial</strong></a></p>
       <p>
         <img src="https://img.shields.io/github/stars/ntworm/rc-setlist?style=flat-square&color=F2B94B" alt="stars" />
         <img src="https://img.shields.io/github/last-commit/ntworm/rc-setlist?style=flat-square" alt="last-commit" /><br />
@@ -52,7 +52,7 @@
     <td width="50%" valign="top" align="center">
       <h3 align="center">PhaseSlip</h3>
       <p>Aligns the phase of mics that recorded the same source, like a boom and lavaliers. It cuts each clip where the delay changes and shifts every piece by whole samples. You hear it before it is written.</p>
-      <p><a href="https://ntworm.github.io/phaseslip-desktop/"><strong>Page</strong></a> · <a href="https://github.com/ntworm/phaseslip-luna"><strong>LUNA source</strong></a><br />10-day free trial: <a href="https://gabworm.gumroad.com/l/phaseslip-luna-trial"><strong>LUNA</strong></a> · <a href="https://gabworm.gumroad.com/l/phaseslip-live-trial"><strong>Live</strong></a> · <a href="https://gabworm.gumroad.com/l/phaseslip-standalone-trial"><strong>App</strong></a></p>
+      <p><a href="https://github.com/ntworm/phaseslip-luna"><strong>Source</strong></a> (LUNA) · <a href="https://ntworm.github.io/phaseslip-desktop/"><strong>Page</strong></a><br />10-day free trial: <a href="https://gabworm.gumroad.com/l/phaseslip-luna-trial"><strong>LUNA</strong></a> · <a href="https://gabworm.gumroad.com/l/phaseslip-live-trial"><strong>Live</strong></a> · <a href="https://gabworm.gumroad.com/l/phaseslip-standalone-trial"><strong>App</strong></a></p>
       <p>
         <img src="https://img.shields.io/github/stars/ntworm/phaseslip-luna?style=flat-square&color=F2B94B" alt="stars" />
         <img src="https://img.shields.io/github/last-commit/ntworm/phaseslip-luna?style=flat-square" alt="last-commit" /><br />
@@ -63,7 +63,7 @@
     <td width="50%" valign="top" align="center">
       <h3 align="center">INTER:AKT</h3>
       <p>A browser instrument for playing Gaussian splat captures live to music. Light, fog, glitch and camera act on the capture, and Ableton Live drives every control over MIDI.</p>
-      <p><a href="https://ntworm.github.io/work/interakt"><strong>Project page</strong></a></p>
+      <p><a href="https://ntworm.github.io/work/interakt"><strong>Page</strong></a> (source is private)</p>
       <p>
         <img src="https://img.shields.io/badge/status-in_development-F2B94B?style=flat-square" alt="status in_development" />
       </p>
