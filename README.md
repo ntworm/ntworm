@@ -33,6 +33,14 @@
     <td colspan="3">
       <h3>RC Surface <sub>· free, source available</sub></h3>
       <p>A control surface for Ableton Live that opens in the browser of a phone or tablet. Pads, knobs, faders, XY pads, mixer, transport and track recording. Each control can move a Live parameter, play a MIDI note or launch a clip, and so can the phone's motion sensors, microphone and camera. Nothing is installed on the phone.</p>
+      <p>
+        <img src="https://img.shields.io/github/stars/ntworm/rc-surface?style=flat-square&color=F2B94B" alt="stars" />
+        <img src="https://img.shields.io/github/v/release/ntworm/rc-surface?style=flat-square&color=2EC4B6&label=version" alt="v/release" />
+        <img src="https://img.shields.io/github/last-commit/ntworm/rc-surface?style=flat-square" alt="last-commit" />
+        <img src="https://img.shields.io/badge/license-PolyForm_NC-2EC4B6?style=flat-square" alt="license PolyForm NC" />
+        <img src="https://img.shields.io/badge/platform-Ableton_Live_12-2EC4B6?style=flat-square" alt="platform Ableton Live 12" />
+        <img src="https://img.shields.io/badge/price-free-F2B94B?style=flat-square" alt="price free" />
+      </p>
     </td>
   </tr>
   <tr>
@@ -52,6 +60,14 @@
     <td colspan="3">
       <h3>RC Setlist</h3>
       <p>Runs a live show from Ableton Live. Songs and sections come from the locators in your Arrangement, and a click on a song jumps Live to it. Phones on the same network show the lyrics or work as a remote, and several computers can follow one master.</p>
+      <p>
+        <img src="https://img.shields.io/github/stars/ntworm/rc-setlist?style=flat-square&color=F2B94B" alt="stars" />
+        <img src="https://img.shields.io/github/last-commit/ntworm/rc-setlist?style=flat-square" alt="last-commit" />
+        <img src="https://img.shields.io/badge/free_extension-source_available-2EC4B6?style=flat-square" alt="free extension source available" />
+        <img src="https://img.shields.io/badge/app-Commercial-2EC4B6?style=flat-square" alt="app Commercial" />
+        <img src="https://img.shields.io/badge/platform-Windows-2EC4B6?style=flat-square" alt="platform Windows" />
+        <img src="https://img.shields.io/badge/trial-10_days-F2B94B?style=flat-square" alt="trial 10 days" />
+      </p>
     </td>
   </tr>
   <tr>
@@ -76,6 +92,13 @@
     <td colspan="3">
       <h3>PhaseSlip</h3>
       <p>Lines up the phase of mics that recorded the same source, like a boom and lavaliers. It measures each clip against a reference track, cuts the clip where the delay changes and shifts every piece by whole samples. You hear the result before anything is written.</p>
+      <p>
+        <img src="https://img.shields.io/badge/editions-Live_%C2%B7_LUNA_%C2%B7_Windows-F2B94B?style=flat-square" alt="editions Live · LUNA · Windows" />
+        <img src="https://img.shields.io/badge/license-Commercial-2EC4B6?style=flat-square" alt="license Commercial" />
+        <img src="https://img.shields.io/badge/platform-Windows-2EC4B6?style=flat-square" alt="platform Windows" />
+        <img src="https://img.shields.io/badge/one_key-per_edition-2EC4B6?style=flat-square" alt="one key per edition" />
+        <img src="https://img.shields.io/badge/trial-10_days-F2B94B?style=flat-square" alt="trial 10 days" />
+      </p>
     </td>
   </tr>
   <tr>
@@ -105,6 +128,12 @@
     <td colspan="3">
       <h3>RC Rec</h3>
       <p>Turns a phone into a recording remote. The app runs on the computer beside the DAW; you scan a QR code and record from the booth or from the room, without walking back to the keyboard.</p>
+      <p>
+        <img src="https://img.shields.io/badge/edition-Live-F2B94B?style=flat-square" alt="edition Live" />
+        <img src="https://img.shields.io/badge/license-Commercial-2EC4B6?style=flat-square" alt="license Commercial" />
+        <img src="https://img.shields.io/badge/platform-Windows-2EC4B6?style=flat-square" alt="platform Windows" />
+        <img src="https://img.shields.io/badge/trial-10_days-F2B94B?style=flat-square" alt="trial 10 days" />
+      </p>
     </td>
   </tr>
   <tr>
@@ -124,6 +153,12 @@
     <td colspan="3">
       <h3>INTER:AKT <sub>· in development</sub></h3>
       <p>A browser instrument for playing Gaussian splat captures live to music. Light, fog, glitch and camera act on the capture, and Ableton Live drives every control over MIDI.</p>
+      <p>
+        <img src="https://img.shields.io/badge/status-in_development-F2B94B?style=flat-square" alt="status in development" />
+        <img src="https://img.shields.io/badge/runs_in-browser-2EC4B6?style=flat-square" alt="runs in browser" />
+        <img src="https://img.shields.io/badge/control-MIDI_from_Live-2EC4B6?style=flat-square" alt="control MIDI from Live" />
+        <img src="https://img.shields.io/badge/license-private-2EC4B6?style=flat-square" alt="license private" />
+      </p>
     </td>
   </tr>
   <tr>
@@ -159,6 +194,11 @@
   <tr><td><strong>Creative coding</strong></td><td>Max/MSP · Max4Live · TouchDesigner · Hydra.js · live coding</td></tr>
   <tr><td><strong>Web & protocols</strong></td><td>JavaScript · TypeScript · Astro · Web Audio API · MIDI · OSC · MediaPipe</td></tr>
 </table>
+
+## GitHub activity
+
+<img src="https://github-readme-stats.vercel.app/api?username=ntworm&show_icons=true&hide_border=true&bg_color=0d1117&title_color=F2B94B&icon_color=2EC4B6&text_color=c9d1d9&count_private=true" height="165" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ntworm&layout=compact&hide_border=true&bg_color=0d1117&title_color=F2B94B&text_color=c9d1d9" height="165" alt="Top languages" />
 
 ## Find me
 
