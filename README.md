@@ -23,55 +23,123 @@
 
 <h2 align="center">Products</h2>
 
+<p align="center">
+  Tools I built for my own sound work, for live performance and for post-production.<br />
+  Each edition has its own 10-day free trial, one per computer, with no card needed.
+</p>
+
 <table>
   <tr>
-    <td width="50%" valign="top" align="center">
-      <h3 align="center">RC Surface</h3>
-      <p>A free extension for Ableton Live. Your phone or tablet browser becomes a control surface: pads, knobs, faders, XY pads, mixer and transport. Motion, microphone and camera can be mapped too.</p>
-      <p><a href="https://github.com/ntworm/rc-surface"><strong>Source</strong></a> · <a href="https://ntworm.github.io/rc-surface/"><strong>Page</strong></a></p>
-      <p>
-        <img src="https://img.shields.io/github/stars/ntworm/rc-surface?style=flat-square&color=F2B94B" alt="stars" />
-        <img src="https://img.shields.io/github/last-commit/ntworm/rc-surface?style=flat-square" alt="last-commit" /><br />
-        <img src="https://img.shields.io/badge/license-PolyForm_NC-2EC4B6?style=flat-square" alt="license PolyForm_NC" />
-        <img src="https://img.shields.io/badge/platform-Ableton_Live_12-2EC4B6?style=flat-square" alt="platform Ableton_Live_12" />
-      </p>
-    </td>
-    <td width="50%" valign="top" align="center">
-      <h3 align="center">RC Setlist</h3>
-      <p>An app for Windows and macOS that runs a live show from Ableton Live. Songs and sections come from your Arrangement locators. Phones on the network show the lyrics or work as a remote. The paid app is separate from the free Live extension.</p>
-      <p><a href="https://github.com/ntworm/rc-setlist"><strong>Source</strong></a> (free Live extension) · <a href="https://ntworm.github.io/rc-setlist-desktop/"><strong>Page</strong></a> · <a href="https://gabworm.gumroad.com/l/rc-setlist-trial"><strong>10-day free trial</strong></a></p>
-      <p>
-        <img src="https://img.shields.io/github/stars/ntworm/rc-setlist?style=flat-square&color=F2B94B" alt="stars" />
-        <img src="https://img.shields.io/github/last-commit/ntworm/rc-setlist?style=flat-square" alt="last-commit" /><br />
-        <img src="https://img.shields.io/badge/license-Commercial-2EC4B6?style=flat-square" alt="license Commercial" />
-        <img src="https://img.shields.io/badge/platform-Windows_%7C_macOS-2EC4B6?style=flat-square" alt="platform Windows_%7C_macOS" />
-      </p>
+    <td colspan="3">
+      <h3>RC Surface <sub>· free, source available</sub></h3>
+      <p>A control surface for Ableton Live that opens in the browser of a phone or tablet. Pads, knobs, faders, XY pads, mixer, transport and track recording. Each control can move a Live parameter, play a MIDI note or launch a clip, and so can the phone's motion sensors, microphone and camera. Nothing is installed on the phone.</p>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top" align="center">
-      <h3 align="center">PhaseSlip</h3>
-      <p>Aligns the phase of mics that recorded the same source, like a boom and lavaliers. It cuts each clip where the delay changes and shifts every piece by whole samples. You hear it before it is written.</p>
-      <p><a href="https://github.com/ntworm/phaseslip-luna"><strong>Source</strong></a> (LUNA) · <a href="https://ntworm.github.io/phaseslip-desktop/"><strong>Page</strong></a><br />10-day free trial: <a href="https://gabworm.gumroad.com/l/phaseslip-luna-trial"><strong>LUNA</strong></a> · <a href="https://gabworm.gumroad.com/l/phaseslip-live-trial"><strong>Live</strong></a> · <a href="https://gabworm.gumroad.com/l/phaseslip-standalone-trial"><strong>App</strong></a></p>
-      <p>
-        <img src="https://img.shields.io/github/stars/ntworm/phaseslip-luna?style=flat-square&color=F2B94B" alt="stars" />
-        <img src="https://img.shields.io/github/last-commit/ntworm/phaseslip-luna?style=flat-square" alt="last-commit" /><br />
-        <img src="https://img.shields.io/badge/license-Commercial-2EC4B6?style=flat-square" alt="license Commercial" />
-        <img src="https://img.shields.io/badge/platform-Windows_%7C_macOS-2EC4B6?style=flat-square" alt="platform Windows_%7C_macOS" />
-      </p>
+    <th align="left" width="22%">Edition</th>
+    <th align="left" width="38%">Runs in</th>
+    <th align="left">Links</th>
+  </tr>
+  <tr>
+    <td>Live extension</td>
+    <td>Ableton Live 12 Suite (Beta)</td>
+    <td><a href="https://ntworm.github.io/rc-surface/"><strong>Page</strong></a> · <a href="https://github.com/ntworm/rc-surface"><strong>Source</strong></a> (PolyForm Noncommercial)</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td colspan="3">
+      <h3>RC Setlist</h3>
+      <p>Runs a live show from Ableton Live. Songs and sections come from the locators in your Arrangement, and a click on a song jumps Live to it. Phones on the same network show the lyrics or work as a remote, and several computers can follow one master.</p>
     </td>
-    <td width="50%" valign="top" align="center">
-      <h3 align="center">INTER:AKT</h3>
+  </tr>
+  <tr>
+    <th align="left" width="22%">Edition</th>
+    <th align="left" width="38%">Runs in</th>
+    <th align="left">Links</th>
+  </tr>
+  <tr>
+    <td>Live extension <sub>(free)</sub></td>
+    <td>Inside Ableton Live</td>
+    <td><a href="https://github.com/ntworm/rc-setlist"><strong>Source</strong></a> (source available)</td>
+  </tr>
+  <tr>
+    <td>Windows app</td>
+    <td>Windows, controls Ableton Live</td>
+    <td><a href="https://ntworm.github.io/rc-setlist-desktop/"><strong>Page</strong></a> · <a href="https://gabworm.gumroad.com/l/rc-setlist-trial"><strong>Free trial</strong></a></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td colspan="3">
+      <h3>PhaseSlip</h3>
+      <p>Lines up the phase of mics that recorded the same source, like a boom and lavaliers. It measures each clip against a reference track, cuts the clip where the delay changes and shifts every piece by whole samples. You hear the result before anything is written.</p>
+    </td>
+  </tr>
+  <tr>
+    <th align="left" width="22%">Edition</th>
+    <th align="left" width="38%">Runs in</th>
+    <th align="left">Links</th>
+  </tr>
+  <tr>
+    <td>Live extension</td>
+    <td>Ableton Live 12 Suite (Beta)</td>
+    <td><a href="https://ntworm.github.io/phaseslip-desktop/"><strong>Page</strong></a> · <a href="https://gabworm.gumroad.com/l/phaseslip-live-trial"><strong>Free trial</strong></a></td>
+  </tr>
+  <tr>
+    <td>LUNA add-on</td>
+    <td>LUNA 3.1.1 or newer</td>
+    <td><a href="https://ntworm.github.io/phaseslip-desktop/"><strong>Page</strong></a> · <a href="https://gabworm.gumroad.com/l/phaseslip-luna-trial"><strong>Free trial</strong></a></td>
+  </tr>
+  <tr>
+    <td>Windows app</td>
+    <td>Reads an AAF from any DAW or editor</td>
+    <td><a href="https://ntworm.github.io/phaseslip-desktop/"><strong>Page</strong></a> · <a href="https://gabworm.gumroad.com/l/phaseslip-standalone-trial"><strong>Free trial</strong></a></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td colspan="3">
+      <h3>RC Rec</h3>
+      <p>Turns a phone into a recording remote. The app runs on the computer beside the DAW; you scan a QR code and record from the booth or from the room, without walking back to the keyboard.</p>
+    </td>
+  </tr>
+  <tr>
+    <th align="left" width="22%">Edition</th>
+    <th align="left" width="38%">Runs in</th>
+    <th align="left">Links</th>
+  </tr>
+  <tr>
+    <td>RC Rec for Live</td>
+    <td>Windows, controls Ableton Live</td>
+    <td><a href="https://gabworm.gumroad.com/l/rc-rec-live-trial"><strong>Free trial</strong></a></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td colspan="3">
+      <h3>INTER:AKT <sub>· in development</sub></h3>
       <p>A browser instrument for playing Gaussian splat captures live to music. Light, fog, glitch and camera act on the capture, and Ableton Live drives every control over MIDI.</p>
-      <p><a href="https://ntworm.github.io/work/interakt"><strong>Page</strong></a> (source is private)</p>
-      <p>
-        <img src="https://img.shields.io/badge/status-in_development-F2B94B?style=flat-square" alt="status in_development" />
-      </p>
     </td>
+  </tr>
+  <tr>
+    <th align="left" width="22%">Edition</th>
+    <th align="left" width="38%">Runs in</th>
+    <th align="left">Links</th>
+  </tr>
+  <tr>
+    <td>Browser instrument</td>
+    <td>Any browser, controlled from Live over MIDI</td>
+    <td><a href="https://ntworm.github.io/work/interakt"><strong>Page</strong></a></td>
   </tr>
 </table>
 
 <p align="center">
+  <sub>Source is public only for RC Surface and the free RC Setlist extension. The paid editions are closed source.</sub><br />
   <a href="https://ntworm.github.io/"><strong>Explore selected work →</strong></a>
 </p>
 
