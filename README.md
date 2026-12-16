@@ -138,31 +138,6 @@
 <table>
   <tr>
     <td colspan="3">
-      <h3>RC Rec</h3>
-      <p>Turns a phone into a recording remote. The app runs on the computer beside the DAW; you scan a QR code and record from the booth or from the room, without walking back to the keyboard.</p>
-      <p>
-        <img src="https://img.shields.io/badge/edition-Live-F2B94B?style=flat-square" alt="edition Live" />
-        <img src="https://img.shields.io/badge/license-Commercial-2EC4B6?style=flat-square" alt="license Commercial" />
-        <img src="https://img.shields.io/badge/platform-Windows-2EC4B6?style=flat-square" alt="platform Windows" />
-        <img src="https://img.shields.io/badge/trial-10_days-F2B94B?style=flat-square" alt="trial 10 days" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <th align="left" width="22%">Edition</th>
-    <th align="left" width="38%">Runs in</th>
-    <th align="left">Links</th>
-  </tr>
-  <tr>
-    <td>RC Rec for Live</td>
-    <td>Windows, controls Ableton Live</td>
-    <td><a href="https://gabworm.gumroad.com/l/rc-rec-live-trial"><strong>Free trial</strong></a></td>
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <td colspan="3">
       <h3>INTER:AKT <sub>· in development</sub></h3>
       <p>A browser instrument for playing Gaussian splat captures live to music. Light, fog, glitch and camera act on the capture, and Ableton Live drives every control over MIDI.</p>
       <p>
