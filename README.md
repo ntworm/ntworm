@@ -10,6 +10,8 @@
     <a href="https://ntworm.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-ntworm.github.io-F2B94B?style=for-the-badge&logo=githubpages&logoColor=111111" alt="Portfolio" /></a>
     <a href="https://linkedin.com/in/gabrielworm"><img src="https://img.shields.io/badge/LinkedIn-gabrielworm-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
     <a href="https://www.imdb.com/name/nm16356368/"><img src="https://img.shields.io/badge/IMDb-Gabriel_Worm-F5C518?style=for-the-badge&logo=imdb&logoColor=111111" alt="IMDb" /></a>
+    <br />
+    <a href="mailto:gabrielwormm@gmail.com"><img src="https://img.shields.io/badge/Email-gabrielwormm-2EC4B6?style=for-the-badge&logo=gmail&logoColor=111111" alt="Email" /></a>
     <a href="https://discord.com/users/gabworm"><img src="https://img.shields.io/badge/Discord-@gabworm-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
     <a href="https://github.com/sponsors/ntworm"><img src="https://img.shields.io/badge/Sponsor-ntworm-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor" /></a>
   </p>
@@ -17,6 +19,16 @@
   <p>
     I direct sound for cinema and music, and I write the software I need for it.<br />
     Graduated in Sound Science and Technology at Universidade Lusófona. Based in Palmas, Tocantins, Brazil.
+  </p>
+
+  <p>
+    <a href="https://github.com/ntworm?tab=followers"><img src="https://img.shields.io/github/followers/ntworm?style=flat-square&label=followers&color=2EC4B6" alt="GitHub followers" /></a>
+    <img src="https://komarev.com/ghpvc/?username=ntworm&color=F2B94B&style=flat-square&label=profile+views" alt="Profile views" />
+  </p>
+
+  <p>
+    <img src="https://github-readme-stats.vercel.app/api?username=ntworm&show_icons=true&count_private=true&hide=contribs,issues&hide_rank=true&card_width=380&hide_border=true&bg_color=0d1117&title_color=F2B94B&icon_color=2EC4B6&text_color=c9d1d9&disable_animations=true" width="55%" alt="GitHub stats" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ntworm&layout=compact&langs_count=6&card_width=330&hide_border=true&bg_color=0d1117&title_color=F2B94B&icon_color=2EC4B6&text_color=c9d1d9&disable_animations=true" width="42%" alt="Top languages" />
   </p>
 
 </div>
@@ -194,17 +206,6 @@
   <tr><td><strong>Creative coding</strong></td><td>Max/MSP · Max4Live · TouchDesigner · Hydra.js · live coding</td></tr>
   <tr><td><strong>Web & protocols</strong></td><td>JavaScript · TypeScript · Astro · Web Audio API · MIDI · OSC · MediaPipe</td></tr>
 </table>
-
-## GitHub activity
-
-<img src="https://github-readme-stats.vercel.app/api?username=ntworm&show_icons=true&hide_border=true&bg_color=0d1117&title_color=F2B94B&icon_color=2EC4B6&text_color=c9d1d9&count_private=true" height="165" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ntworm&layout=compact&hide_border=true&bg_color=0d1117&title_color=F2B94B&text_color=c9d1d9" height="165" alt="Top languages" />
-
-## Find me
-
-<a href="mailto:gabrielwormm@gmail.com"><strong>Email</strong></a> · <a href="https://linkedin.com/in/gabrielworm"><strong>LinkedIn</strong></a> · Discord <code>@gabworm</code> · <a href="https://www.imdb.com/name/nm16356368/"><strong>IMDb</strong></a>
-
-<a href="https://github.com/ntworm?tab=followers"><img src="https://img.shields.io/github/followers/ntworm?style=flat-square&label=followers&color=2EC4B6" alt="GitHub followers" /></a> <img src="https://komarev.com/ghpvc/?username=ntworm&color=F2B94B&style=flat-square&label=profile+views" alt="Profile views" />
 
 <sub>“I do it because I love it, and I love it because of who I am.”</sub>
 
