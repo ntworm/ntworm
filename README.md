@@ -27,8 +27,8 @@
   </p>
 
   <p>
-    <img src="https://github-readme-stats.vercel.app/api?username=ntworm&show_icons=true&count_private=true&hide=contribs,issues&hide_rank=true&card_width=380&hide_border=true&bg_color=0d1117&title_color=F2B94B&icon_color=2EC4B6&text_color=c9d1d9&disable_animations=true" width="55%" alt="GitHub stats" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ntworm&layout=compact&langs_count=6&card_width=330&hide_border=true&bg_color=0d1117&title_color=F2B94B&icon_color=2EC4B6&text_color=c9d1d9&disable_animations=true" width="42%" alt="Top languages" />
+    <img src="https://github-readme-stats.vercel.app/api?username=ntworm&show_icons=true&count_private=true&hide=contribs,issues&hide_rank=true&custom_title=Stats&card_width=380&hide_border=true&bg_color=0d1117&title_color=F2B94B&icon_color=2EC4B6&text_color=c9d1d9&disable_animations=true" width="55%" alt="GitHub stats" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ntworm&layout=compact&custom_title=Languages&langs_count=6&card_width=330&hide_border=true&bg_color=0d1117&title_color=F2B94B&icon_color=2EC4B6&text_color=c9d1d9&disable_animations=true" width="42%" alt="Top languages" />
   </p>
 
 </div>
