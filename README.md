@@ -112,9 +112,9 @@
       <h3>PhaseSlip</h3>
       <p>Lines up the phase of mics that recorded the same source, like a boom and lavaliers. It measures each clip against a reference track, cuts the clip where the delay changes and shifts every piece by whole samples. You hear the result before anything is written.</p>
       <p>
-        <img src="https://img.shields.io/badge/editions-Live_%C2%B7_LUNA_%C2%B7_Windows-F2B94B?style=flat-square" alt="editions Live · LUNA · Windows" />
+        <img src="https://img.shields.io/badge/editions-Live_%C2%B7_LUNA_%C2%B7_Windows_%C2%B7_Mac-F2B94B?style=flat-square" alt="editions Live · LUNA · Windows · Mac" />
         <img src="https://img.shields.io/badge/license-Commercial-2EC4B6?style=flat-square" alt="license Commercial" />
-        <img src="https://img.shields.io/badge/platform-Windows-2EC4B6?style=flat-square" alt="platform Windows" />
+        <img src="https://img.shields.io/badge/platform-Windows_%C2%B7_macOS-2EC4B6?style=flat-square" alt="platform Windows · macOS" />
         <img src="https://img.shields.io/badge/one_key-per_edition-2EC4B6?style=flat-square" alt="one key per edition" />
         <img src="https://img.shields.io/badge/trial-10_or_20_days-F2B94B?style=flat-square" alt="trial 10 or 20 days" />
       </p>
@@ -136,8 +136,8 @@
     <td><a href="https://ntworm.github.io/phaseslip-desktop/"><strong>Page</strong></a> · <a href="https://gabworm.gumroad.com/l/phaseslip-luna-trial"><strong>Free trial</strong></a> (20 days)</td>
   </tr>
   <tr>
-    <td>Windows app</td>
-    <td>Reads an AAF from any DAW or editor</td>
+    <td>Windows and Mac app</td>
+    <td>Reads an AAF from any DAW or editor. The Mac build is tested on macOS, not yet with Live or LUNA on a Mac</td>
     <td><a href="https://ntworm.github.io/phaseslip-desktop/"><strong>Page</strong></a> · <a href="https://gabworm.gumroad.com/l/phaseslip-standalone-trial"><strong>Free trial</strong></a> (10 days)</td>
   </tr>
 </table>
