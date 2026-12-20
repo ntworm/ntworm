@@ -37,21 +37,23 @@
 
 <p align="center">
   Tools I built for my own sound work, for live performance and for post-production.<br />
-  Each edition has its own 10-day free trial, one per computer, with no card needed.
+  Each paid edition has its own free trial, one per computer, with no card needed.
 </p>
 
 <table>
   <tr>
     <td colspan="3">
-      <h3>RC Surface <sub>· free, source available</sub></h3>
+      <h3>RC Surface <sub>· free for Live, paid add-on for LUNA</sub></h3>
       <p>A control surface for Ableton Live that opens in the browser of a phone or tablet. Pads, knobs, faders, XY pads, mixer, transport and track recording. Each control can move a Live parameter, play a MIDI note or launch a clip, and so can the phone's motion sensors, microphone and camera. Nothing is installed on the phone.</p>
       <p>
         <img src="https://img.shields.io/github/stars/ntworm/rc-surface?style=flat-square&color=F2B94B" alt="stars" />
         <img src="https://img.shields.io/github/v/release/ntworm/rc-surface?style=flat-square&color=2EC4B6&label=version" alt="v/release" />
         <img src="https://img.shields.io/github/last-commit/ntworm/rc-surface?style=flat-square" alt="last-commit" />
+        <img src="https://img.shields.io/badge/Live_extension-free_%C2%B7_source_available-2EC4B6?style=flat-square" alt="Live extension free, source available" />
         <img src="https://img.shields.io/badge/license-PolyForm_NC-2EC4B6?style=flat-square" alt="license PolyForm NC" />
-        <img src="https://img.shields.io/badge/platform-Ableton_Live_12-2EC4B6?style=flat-square" alt="platform Ableton Live 12" />
-        <img src="https://img.shields.io/badge/price-free-F2B94B?style=flat-square" alt="price free" />
+        <img src="https://img.shields.io/badge/platform-Ableton_Live_12_%C2%B7_LUNA-2EC4B6?style=flat-square" alt="platform Ableton Live 12 and LUNA" />
+        <img src="https://img.shields.io/badge/LUNA_add--on-US%2419.90-F2B94B?style=flat-square" alt="LUNA add-on US$19.90" />
+        <img src="https://img.shields.io/badge/LUNA_trial-30_days-F2B94B?style=flat-square" alt="LUNA trial 30 days" />
       </p>
     </td>
   </tr>
@@ -64,6 +66,11 @@
     <td>Live extension</td>
     <td>Ableton Live 12 Suite (Beta)</td>
     <td><a href="https://ntworm.github.io/rc-surface/"><strong>Page</strong></a> · <a href="https://github.com/ntworm/rc-surface"><strong>Source</strong></a> (PolyForm Noncommercial)</td>
+  </tr>
+  <tr>
+    <td>LUNA add-on</td>
+    <td>LUNA 3.1.3 or newer</td>
+    <td><a href="https://ntworm.github.io/rc-surface/luna/"><strong>Page</strong></a> · <a href="https://gabworm.gumroad.com/l/rc-surface-luna-trial"><strong>Free trial</strong></a> (30 days)</td>
   </tr>
 </table>
 
@@ -94,7 +101,7 @@
   </tr>
   <tr>
     <td>Windows app</td>
-    <td>Windows, controls Ableton Live</td>
+    <td>Windows, controls Ableton Live. A Mac build ships in the download, not tested yet</td>
     <td><a href="https://ntworm.github.io/rc-setlist-desktop/"><strong>Page</strong></a> · <a href="https://gabworm.gumroad.com/l/rc-setlist-trial"><strong>Free trial</strong></a></td>
   </tr>
 </table>
@@ -109,7 +116,7 @@
         <img src="https://img.shields.io/badge/license-Commercial-2EC4B6?style=flat-square" alt="license Commercial" />
         <img src="https://img.shields.io/badge/platform-Windows-2EC4B6?style=flat-square" alt="platform Windows" />
         <img src="https://img.shields.io/badge/one_key-per_edition-2EC4B6?style=flat-square" alt="one key per edition" />
-        <img src="https://img.shields.io/badge/trial-10_days-F2B94B?style=flat-square" alt="trial 10 days" />
+        <img src="https://img.shields.io/badge/trial-10_or_20_days-F2B94B?style=flat-square" alt="trial 10 or 20 days" />
       </p>
     </td>
   </tr>
@@ -121,17 +128,17 @@
   <tr>
     <td>Live extension</td>
     <td>Ableton Live 12 Suite (Beta)</td>
-    <td><a href="https://ntworm.github.io/phaseslip-desktop/"><strong>Page</strong></a> · <a href="https://gabworm.gumroad.com/l/phaseslip-live-trial"><strong>Free trial</strong></a></td>
+    <td><a href="https://ntworm.github.io/phaseslip-desktop/"><strong>Page</strong></a> · <a href="https://gabworm.gumroad.com/l/phaseslip-live-trial"><strong>Free trial</strong></a> (10 days)</td>
   </tr>
   <tr>
     <td>LUNA add-on</td>
     <td>LUNA 3.1.1 or newer</td>
-    <td><a href="https://ntworm.github.io/phaseslip-desktop/"><strong>Page</strong></a> · <a href="https://gabworm.gumroad.com/l/phaseslip-luna-trial"><strong>Free trial</strong></a></td>
+    <td><a href="https://ntworm.github.io/phaseslip-desktop/"><strong>Page</strong></a> · <a href="https://gabworm.gumroad.com/l/phaseslip-luna-trial"><strong>Free trial</strong></a> (20 days)</td>
   </tr>
   <tr>
     <td>Windows app</td>
     <td>Reads an AAF from any DAW or editor</td>
-    <td><a href="https://ntworm.github.io/phaseslip-desktop/"><strong>Page</strong></a> · <a href="https://gabworm.gumroad.com/l/phaseslip-standalone-trial"><strong>Free trial</strong></a></td>
+    <td><a href="https://ntworm.github.io/phaseslip-desktop/"><strong>Page</strong></a> · <a href="https://gabworm.gumroad.com/l/phaseslip-standalone-trial"><strong>Free trial</strong></a> (10 days)</td>
   </tr>
 </table>
 
@@ -161,7 +168,7 @@
 </table>
 
 <p align="center">
-  <sub>Source is public only for RC Surface and the free RC Setlist extension. The paid editions are closed source.</sub><br />
+  <sub>Source is public only for the free RC Surface Live extension and the free RC Setlist extension. The paid editions are closed source.</sub><br />
   <a href="https://ntworm.github.io/"><strong>Explore selected work →</strong></a>
 </p>
 
