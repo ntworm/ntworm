@@ -84,7 +84,7 @@
         <img src="https://img.shields.io/github/last-commit/ntworm/rc-setlist?style=flat-square" alt="last-commit" />
         <img src="https://img.shields.io/badge/free_extension-source_available-2EC4B6?style=flat-square" alt="free extension source available" />
         <img src="https://img.shields.io/badge/app-Commercial-2EC4B6?style=flat-square" alt="app Commercial" />
-        <img src="https://img.shields.io/badge/platform-Windows-2EC4B6?style=flat-square" alt="platform Windows" />
+        <img src="https://img.shields.io/badge/platform-Windows_%C2%B7_macOS-2EC4B6?style=flat-square" alt="platform Windows · macOS" />
         <img src="https://img.shields.io/badge/trial-10_days-F2B94B?style=flat-square" alt="trial 10 days" />
       </p>
     </td>
@@ -100,8 +100,8 @@
     <td><a href="https://github.com/ntworm/rc-setlist"><strong>Source</strong></a> (source available)</td>
   </tr>
   <tr>
-    <td>Windows app</td>
-    <td>Windows, controls Ableton Live. A Mac build ships in the download, not tested yet</td>
+    <td>Windows and Mac app</td>
+    <td>Windows and macOS (Apple silicon and Intel), controls Ableton Live. The Mac build is not yet tested with Live on a Mac</td>
     <td><a href="https://ntworm.github.io/rc-setlist-desktop/"><strong>Page</strong></a> · <a href="https://gabworm.gumroad.com/l/rc-setlist-trial"><strong>Free trial</strong></a></td>
   </tr>
 </table>
