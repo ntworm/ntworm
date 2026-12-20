@@ -43,33 +43,33 @@
 <table>
   <tr>
     <td colspan="3">
-      <h3>RC Surface <sub>· for Ableton Live and for LUNA</sub></h3>
-      <p>A control surface that opens in the browser of a phone or tablet, with one edition for Ableton Live and a full edition for LUNA. Pads, knobs, faders, XY pads, mixer, transport and track recording. The phone's motion sensors, microphone and camera can drive controls too. Nothing is installed on the phone.</p>
+      <h3>RC Surface <sub>· two apps, one for Ableton Live and one for LUNA</sub></h3>
+      <p>A control surface that opens in the browser of a phone or tablet. Pads, knobs, faders, XY pads, mixer, transport and track recording, and the phone's motion sensors, microphone and camera can drive controls too. Nothing is installed on the phone. It comes as two separate apps, each built for its own DAW and its own way of working.</p>
       <p>
         <img src="https://img.shields.io/github/stars/ntworm/rc-surface?style=flat-square&color=F2B94B" alt="stars" />
         <img src="https://img.shields.io/github/v/release/ntworm/rc-surface?style=flat-square&color=2EC4B6&label=version" alt="v/release" />
         <img src="https://img.shields.io/github/last-commit/ntworm/rc-surface?style=flat-square" alt="last-commit" />
-        <img src="https://img.shields.io/badge/Live_edition-free_%C2%B7_source_available-2EC4B6?style=flat-square" alt="Live edition free, source available" />
+        <img src="https://img.shields.io/badge/for_Live-free_%C2%B7_source_available-2EC4B6?style=flat-square" alt="for Live: free, source available" />
         <img src="https://img.shields.io/badge/license-PolyForm_NC-2EC4B6?style=flat-square" alt="license PolyForm NC" />
         <img src="https://img.shields.io/badge/platform-Ableton_Live_12_%C2%B7_LUNA-2EC4B6?style=flat-square" alt="platform Ableton Live 12 and LUNA" />
-        <img src="https://img.shields.io/badge/LUNA_edition-US%2419.90-F2B94B?style=flat-square" alt="LUNA edition US$19.90" />
+        <img src="https://img.shields.io/badge/for_LUNA-US%2419.90-F2B94B?style=flat-square" alt="for LUNA: US$19.90" />
         <img src="https://img.shields.io/badge/LUNA_trial-30_days-F2B94B?style=flat-square" alt="LUNA trial 30 days" />
       </p>
     </td>
   </tr>
   <tr>
-    <th align="left" width="22%">Edition</th>
+    <th align="left" width="22%">App</th>
     <th align="left" width="38%">Runs in</th>
     <th align="left">Links</th>
   </tr>
   <tr>
-    <td>Live extension <sub>(free)</sub></td>
-    <td>Ableton Live 12 Suite (Beta). The light edition: each control moves a Live parameter, plays a MIDI note or launches a clip</td>
+    <td>RC Surface for Live <sub>(free)</sub></td>
+    <td>Ableton Live 12 Suite (Beta), as an extension. Each control moves a Live parameter, plays a MIDI note or launches a clip. Source available, free for noncommercial use</td>
     <td><a href="https://ntworm.github.io/rc-surface/"><strong>Page</strong></a> · <a href="https://github.com/ntworm/rc-surface"><strong>Source</strong></a> (PolyForm Noncommercial)</td>
   </tr>
   <tr>
-    <td>LUNA add-on <sub>(US$19.90)</sub></td>
-    <td>LUNA 3.1.3 or newer. The full edition: performance, mixer and snapshot pages, sensor pages, take recording, automation recording and a map to bind any LUNA parameter</td>
+    <td>RC Surface for LUNA <sub>(US$19.90)</sub></td>
+    <td>LUNA 3.1.3 or newer, as an add-on. Written for LUNA's own engine: performance, mixer and snapshot pages, sensor pages, take recording, automation recording and a map to bind any LUNA parameter</td>
     <td><a href="https://ntworm.github.io/rc-surface/luna/"><strong>Page</strong></a> · <a href="https://gabworm.gumroad.com/l/rc-surface-luna-trial"><strong>Free trial</strong></a> (30 days)</td>
   </tr>
 </table>
