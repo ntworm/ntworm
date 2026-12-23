@@ -110,7 +110,7 @@
   <tr>
     <td colspan="3">
       <h3>PhaseSlip</h3>
-      <p>Lines up the phase of mics that recorded the same source, like a boom and lavaliers. It measures each clip against a reference track, cuts the clip where the delay changes and shifts every piece by whole samples. You hear the result before anything is written.</p>
+      <p>Lines up the phase of mics that recorded the same source, like a boom and lavaliers. It measures each clip against a reference track, cuts the clip where the delay changes and slides every piece into time. You hear the result before anything is written.</p>
       <p>
         <img src="https://img.shields.io/badge/editions-Live_%C2%B7_LUNA_%C2%B7_Windows_%C2%B7_Mac-F2B94B?style=flat-square" alt="editions Live · LUNA · Windows · Mac" />
         <img src="https://img.shields.io/badge/license-Commercial-2EC4B6?style=flat-square" alt="license Commercial" />
@@ -145,13 +145,16 @@
 <table>
   <tr>
     <td colspan="3">
-      <h3>INTER:AKT <sub>· in development</sub></h3>
-      <p>A browser instrument for playing Gaussian splat captures live to music. Light, fog, glitch and camera act on the capture, and Ableton Live drives every control over MIDI.</p>
+      <h3>INTER:AKT</h3>
+      <p>Opens Gaussian splatting captures in the browser, moves a camera through them and puts light, fog, lines, expansion and glitch on their points. You play it from the panel, from a tap on the image or from MIDI, and save a PNG photo or a WebM video up to 4K. Nothing to install and no account.</p>
+      <p><a href="https://ntworm.github.io/inter-akt/"><img src="https://raw.githubusercontent.com/ntworm/inter-akt/main/images/effects-en.webp" width="720" alt="INTER:AKT with fog and a beam of light on a capture" /></a></p>
       <p>
-        <img src="https://img.shields.io/badge/status-in_development-F2B94B?style=flat-square" alt="status in development" />
-        <img src="https://img.shields.io/badge/runs_in-browser-2EC4B6?style=flat-square" alt="runs in browser" />
-        <img src="https://img.shields.io/badge/control-MIDI_from_Live-2EC4B6?style=flat-square" alt="control MIDI from Live" />
-        <img src="https://img.shields.io/badge/license-private-2EC4B6?style=flat-square" alt="license private" />
+        <img src="https://img.shields.io/github/stars/ntworm/inter-akt?style=flat-square&color=F2B94B" alt="stars" />
+        <img src="https://img.shields.io/github/last-commit/ntworm/inter-akt?style=flat-square" alt="last-commit" />
+        <img src="https://img.shields.io/badge/noncommercial_use-free-2EC4B6?style=flat-square" alt="free for noncommercial use" />
+        <img src="https://img.shields.io/badge/license-PolyForm_NC-2EC4B6?style=flat-square" alt="license PolyForm NC" />
+        <img src="https://img.shields.io/badge/source-closed-2EC4B6?style=flat-square" alt="source closed" />
+        <img src="https://img.shields.io/badge/runs_in-Edge_%C2%B7_Chrome-2EC4B6?style=flat-square" alt="runs in Edge and Chrome" />
       </p>
     </td>
   </tr>
@@ -161,14 +164,39 @@
     <th align="left">Links</th>
   </tr>
   <tr>
-    <td>Browser instrument</td>
-    <td>Any browser, controlled from Live over MIDI</td>
-    <td><a href="https://ntworm.github.io/work/interakt"><strong>Page</strong></a></td>
+    <td>Browser app <sub>(free)</sub></td>
+    <td>Edge or Chrome on a computer with a graphics card. Ableton Live and MIDI controllers can play it. Three captures come with it, and it opens .ply, .spz, .splat, .ksplat and .sog files</td>
+    <td><a href="https://ntworm.github.io/inter-akt/app/"><strong>Open the app</strong></a> · <a href="https://ntworm.github.io/inter-akt/"><strong>Page</strong></a> · <a href="https://github.com/ntworm/inter-akt"><strong>Repository</strong></a> (compiled app)</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td colspan="3">
+      <h3>Ableton MCP Server</h3>
+      <p>Lets AI agents and Python scripts read and control Ableton Live 12: tracks, clips, devices, transport and mix analysis, through 97 tools.</p>
+      <p>
+        <img src="https://img.shields.io/github/stars/ntworm/ableton-mcp-server?style=flat-square&color=F2B94B" alt="stars" />
+        <img src="https://img.shields.io/github/last-commit/ntworm/ableton-mcp-server?style=flat-square" alt="last-commit" />
+        <img src="https://img.shields.io/badge/license-MIT-2EC4B6?style=flat-square" alt="license MIT" />
+        <img src="https://img.shields.io/badge/platform-Ableton_Live_12-2EC4B6?style=flat-square" alt="platform Ableton Live 12" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <th align="left" width="22%">Edition</th>
+    <th align="left" width="38%">Runs in</th>
+    <th align="left">Links</th>
+  </tr>
+  <tr>
+    <td>Server <sub>(free, open source)</sub></td>
+    <td>Ableton Live 12, with any client of the Model Context Protocol</td>
+    <td><a href="https://ntworm.github.io/ableton-mcp-server/"><strong>Page</strong></a> · <a href="https://github.com/ntworm/ableton-mcp-server"><strong>Source</strong></a> (MIT)</td>
   </tr>
 </table>
 
 <p align="center">
-  <sub>Source is public only for the free RC Surface Live extension and the free RC Setlist extension. The paid editions are closed source.</sub><br />
+  <sub>Source is public for the free RC Surface and RC Setlist extensions and for Ableton MCP Server. INTER:AKT and the paid editions are closed source.</sub><br />
   <a href="https://ntworm.github.io/"><strong>Explore selected work →</strong></a>
 </p>
 
