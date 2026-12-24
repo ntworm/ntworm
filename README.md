@@ -145,12 +145,12 @@
 <table>
   <tr>
     <td colspan="3">
-      <h3>INTER:AKT</h3>
+      <h3>SplatDeck</h3>
       <p>Opens Gaussian splatting captures in the browser, moves a camera through them and puts light, fog, lines, expansion and glitch on their points. You play it from the panel, from a tap on the image or from MIDI, and save a PNG photo or a WebM video up to 4K. Nothing to install and no account.</p>
-      <p><a href="https://ntworm.github.io/inter-akt/"><img src="https://raw.githubusercontent.com/ntworm/inter-akt/main/images/effects-en.webp" width="720" alt="INTER:AKT with fog and a beam of light on a capture" /></a></p>
+      <p><a href="https://ntworm.github.io/splatdeck/"><img src="https://raw.githubusercontent.com/ntworm/splatdeck/main/images/effects-en.webp" width="720" alt="SplatDeck with fog and a beam of light on a capture" /></a></p>
       <p>
-        <img src="https://img.shields.io/github/stars/ntworm/inter-akt?style=flat-square&color=F2B94B" alt="stars" />
-        <img src="https://img.shields.io/github/last-commit/ntworm/inter-akt?style=flat-square" alt="last-commit" />
+        <img src="https://img.shields.io/github/stars/ntworm/splatdeck?style=flat-square&color=F2B94B" alt="stars" />
+        <img src="https://img.shields.io/github/last-commit/ntworm/splatdeck?style=flat-square" alt="last-commit" />
         <img src="https://img.shields.io/badge/noncommercial_use-free-2EC4B6?style=flat-square" alt="free for noncommercial use" />
         <img src="https://img.shields.io/badge/license-PolyForm_NC-2EC4B6?style=flat-square" alt="license PolyForm NC" />
         <img src="https://img.shields.io/badge/source-closed-2EC4B6?style=flat-square" alt="source closed" />
@@ -166,7 +166,7 @@
   <tr>
     <td>Browser app <sub>(free)</sub></td>
     <td>Edge or Chrome on a computer with a graphics card. Ableton Live and MIDI controllers can play it. Three captures come with it, and it opens .ply, .spz, .splat, .ksplat and .sog files</td>
-    <td><a href="https://ntworm.github.io/inter-akt/app/"><strong>Open the app</strong></a> · <a href="https://ntworm.github.io/inter-akt/"><strong>Page</strong></a> · <a href="https://github.com/ntworm/inter-akt"><strong>Repository</strong></a> (compiled app)</td>
+    <td><a href="https://ntworm.github.io/splatdeck/app/"><strong>Open the app</strong></a> · <a href="https://ntworm.github.io/splatdeck/"><strong>Page</strong></a> · <a href="https://github.com/ntworm/splatdeck"><strong>Repository</strong></a> (compiled app)</td>
   </tr>
 </table>
 
@@ -196,7 +196,7 @@
 </table>
 
 <p align="center">
-  <sub>Source is public for the free RC Surface and RC Setlist extensions and for Ableton MCP Server. INTER:AKT and the paid editions are closed source.</sub><br />
+  <sub>Source is public for the free RC Surface and RC Setlist extensions and for Ableton MCP Server. SplatDeck and the paid editions are closed source.</sub><br />
   <a href="https://ntworm.github.io/"><strong>Explore selected work →</strong></a>
 </p>
 
