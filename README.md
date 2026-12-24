@@ -128,17 +128,17 @@
   <tr>
     <td>Live extension</td>
     <td>Ableton Live 12 Suite (Beta)</td>
-    <td><a href="https://ntworm.github.io/phaseslip-desktop/"><strong>Page</strong></a> · <a href="https://gabworm.gumroad.com/l/phaseslip-live-trial"><strong>Free trial</strong></a> (10 days)</td>
+    <td><a href="https://ntworm.github.io/phaseslip-desktop/"><strong>Page</strong></a> · <a href="https://gabworm.gumroad.com/l/phaseslip-trial"><strong>Free trial</strong></a> (10 days)</td>
   </tr>
   <tr>
     <td>LUNA add-on</td>
     <td>LUNA 3.1.1 or newer</td>
-    <td><a href="https://ntworm.github.io/phaseslip-desktop/"><strong>Page</strong></a> · <a href="https://gabworm.gumroad.com/l/phaseslip-luna-trial"><strong>Free trial</strong></a> (20 days)</td>
+    <td><a href="https://ntworm.github.io/phaseslip-desktop/"><strong>Page</strong></a> · <a href="https://gabworm.gumroad.com/l/phaseslip-trial"><strong>Free trial</strong></a> (20 days)</td>
   </tr>
   <tr>
     <td>Windows and Mac app</td>
     <td>Reads an AAF from any DAW or editor. The Mac build is tested on macOS, not yet with Live or LUNA on a Mac</td>
-    <td><a href="https://ntworm.github.io/phaseslip-desktop/"><strong>Page</strong></a> · <a href="https://gabworm.gumroad.com/l/phaseslip-standalone-trial"><strong>Free trial</strong></a> (10 days)</td>
+    <td><a href="https://ntworm.github.io/phaseslip-desktop/"><strong>Page</strong></a> · <a href="https://gabworm.gumroad.com/l/phaseslip-trial"><strong>Free trial</strong></a> (10 days)</td>
   </tr>
 </table>
 
