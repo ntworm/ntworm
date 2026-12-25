@@ -101,7 +101,7 @@
   </tr>
   <tr>
     <td>Windows and Mac app</td>
-    <td>Windows and macOS (Apple silicon and Intel), controls Ableton Live. The Mac build is not yet tested with Live on a Mac</td>
+    <td>Windows and macOS (Apple silicon and Intel), controls Ableton Live</td>
     <td><a href="https://ntworm.github.io/rc-setlist-desktop/"><strong>Page</strong></a> · <a href="https://gabworm.gumroad.com/l/rc-setlist-trial"><strong>Free trial</strong></a></td>
   </tr>
 </table>
@@ -137,7 +137,7 @@
   </tr>
   <tr>
     <td>Windows and Mac app</td>
-    <td>Reads an AAF from any DAW or editor. The Mac build is tested on macOS, not yet with Live or LUNA on a Mac</td>
+    <td>Reads an AAF from any DAW or editor</td>
     <td><a href="https://ntworm.github.io/phaseslip-desktop/"><strong>Page</strong></a> · <a href="https://gabworm.gumroad.com/l/phaseslip-trial"><strong>Free trial</strong></a> (10 days)</td>
   </tr>
 </table>
